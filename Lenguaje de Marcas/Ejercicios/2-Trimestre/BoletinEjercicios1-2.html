@@ -11,9 +11,18 @@
     <h1>Bloque 1</h1>
     <h2><a href="index2.html">Ejercicio 1. El esqueleto head  y el viewport</a></h2>
     <h2>Ejercicio 2. Rutas relativas y estructura de carpetas</h2>
-    <p><link rel="stylesheet" href="../CSS/estilos.css"></p>
+    <p>< link rel="stylesheet" href="../CSS/estilos.css"><br>< link rel="stylesheet" href="../CSS/reset.css"></p>
 
     <h2>Ejercicio 3. Detección de errores de sintaxis y buenas costumbres</h2>
+    <p>/* CABECERA PRINCIPAL */ <br>
+        header { <br>
+            background: #0b3d91; <br>
+            color: white } <br><br>
+    
+        .CajaAviso { <br>
+            color: red; <br>
+            font-size: 16px; <br>
+            } </p>
 
     <h2>Ejercicio 4. Preguntas cortas de comprensión</h2>
     <ol type="a">
@@ -26,9 +35,29 @@
     <h2>Ejercicio 5. Escritura de selectores</h2>
     <ul>
         <li>5.1.Todos los párrafos (< p >) de la página.</li>
-        <p>p{color:blue;<br>font-size:12;}</p>
+        <p>p{<br>color:blue;<br>font-size:12; <br> }</p>
         <li>5.2.El único elemento que tiene el atributo id="pie-pagina".</li>
-        <p></p>
+        <p>#pie-pagina {<br>background-color: yellow; <br> }</p>
+        <li>5.3.Todos los elementos que tengan la clase alerta.</li>
+        <p>.alerta {<br> color:white; <br> background-color:red; <br> }</p>
+        <li>5.4.Todos los enlaces ( < a> ) que estén dentro de una lista ( < ul> ), pero no los que estén fuera.</li>
+        <p>nav a {<br>color:white; <br> font-size:12; <br> }</p>
+        <li>5.5.Los encabezados < h1> , < h2> y < h3> a la vez para darles el mismo tipo de letra.</li>
+        <p>h1, h2, h3 {<br> background-color:grey; <br> font-weight: bold; <br> }</p>
+        <li>5.6. El primer elemento < li> de cualquier lista.</li>
+        <p>li:first-child { font-weight: bold; }</p>
+        <li>5.7.Un campo < input> cuando el usuario hace clic en él o llega con el tabulador (foco).</li>
+        <p>imput:focus {<br>background-color:lightpink; <br> }</p>
+        <li>5.8.Todos los párrafos excepto los que tengan la clase .intro .</li>
+        <p>.p:not(.alerta){<br> color:purple; <br> }</p>
     </ul>
+    <h2>Ejercicio 6. Cascada, especificidad y el orden «LoVe HAte»</h2>
+    <ol type="a">
+        <li>Dado el siguiente fragmento HTML y las reglas CSS, ¿de qué color se verá el texto del párrafo? Justifica tu respuesta según las reglas de especificidad:</li>
+        <p>Pues segun las reglas de CSS nos dice que en caso que haya un id y una clase el que mas peso tiene por encima de todas es la id, por lo tanto el texto del parrafo se vera de color verde.</p>
+        <li>Ordena correctamente las siguientes reglas para estilizar los estados de un enlace y explica qué pasaría si pusieras :hover antes que :visited :</li>
+    
+    
+    </ol>
 </body>
 </html>
