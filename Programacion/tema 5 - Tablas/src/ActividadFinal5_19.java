@@ -1,21 +1,24 @@
 import java.util.Scanner;
-
+import java.util.Arrays;
 public class ActividadFinal5_19 {
 	static Scanner sc = new Scanner(System.in);	
-	static void avanzar1Puesto(int t[], int dorsal) {
-		int pos=busqueda(t,dorsal);
-		if(pos==-1) {
-			System.out.print("La carrera ha finalizado");
-		}else {
+	static int[] leerLlegada() {
+		int registro[] = new int[10];
+		int n = 0;
+		System.out.print("Dorsal que llega (-1 para terminar): ");
+		int dorsal = sc.nextInt();
+		while (dorsal != -1) {
+			registro[n] = dorsal;
+			n++;
+			dorsal = sc.nextInt();
+		}
+		
+		return Arrays.copyOf(registro, n);
 	}
 	public static void main(String[] args) {
-		int i=0;
 		int dorsal;
-		int registro[]= new int [0];
-		System.out.print("Introduce el dorsal:");
-		dorsal = sc.nextInt();
-        while (dorsal != -1) {
-		}
+		int registro[]= leerLlegada();
+		System.out.println(registro);
 
 	}
 
