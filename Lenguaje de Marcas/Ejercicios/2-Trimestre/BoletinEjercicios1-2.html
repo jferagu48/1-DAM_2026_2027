@@ -56,8 +56,16 @@
         <li>Dado el siguiente fragmento HTML y las reglas CSS, ¿de qué color se verá el texto del párrafo? Justifica tu respuesta según las reglas de especificidad:</li>
         <p>Pues segun las reglas de CSS nos dice que en caso que haya un id y una clase el que mas peso tiene por encima de todas es la id, por lo tanto el texto del parrafo se vera de color verde.</p>
         <li>Ordena correctamente las siguientes reglas para estilizar los estados de un enlace y explica qué pasaría si pusieras :hover antes que :visited :</li>
-    
-    
+        <p>El orden para establecer un enlace es el siguiente: <br> a:link { color: blue; } <br> a:visited { color: purple; } <br> a:hover { color: orange; } <br> a:active { color: red; } <br><br>Lo que pasa si ponemos el hover por encima del visited es que nos va a salir que ya hemos visitado el enlace y se nos pondra del color corespondiente al que hemos asignado a enlace cuando se haya visitado el mismo, y no debe ser asi ya que el hover es el que es el que cuando estemos encima del enlace queremos que nos salga en rojo para saber que estamos sobre ese enlace para abrirlo, entonces estaria mal posicionado. Por ello hemos ordenado como debe procederse.</p>
+
+    </ol>
+    <h2>Ejercicio 7. Herencia en CSS</h2>
+    <ol type="1">
+        <li>¿Heredarán el < h2> y el < p> el color #333333 y la fuente Georgia ?</li>
+        <p>Si va a heredar la fuente Georgia ambos, ya que estan dentro del contenedpr div y este se le esta asignando clase de estilos donde uno de sus atributos es la fuente Georgia y este tipo de atributos si lo heredan las clases hijas de este contenedor.</p>
+        <li>¿Tendrán el < h2> y el < p> su propio borde negro de 2px ?</li>
+
+
     </ol>
 </body>
 </html>
