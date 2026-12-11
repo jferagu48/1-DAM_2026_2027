@@ -1,0 +1,18 @@
+/*GENERAL*/
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+/* MENU*/
+nav a:hover {
+  color: orange;
+}
+/* PARRAFOS*/
+.importante {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+section p:last-child {
+  font-style: italic;
+}
