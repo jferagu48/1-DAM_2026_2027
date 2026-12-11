@@ -13,8 +13,9 @@ public class ActividadFinal5_20 {
 	            i++;
 	        } else {
 	        	c[k] = b[j];
+	        	j++;
 	        }
-	        j++;
+	        
 	        k++;
         }
         
