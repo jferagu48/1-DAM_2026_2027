@@ -1,7 +1,8 @@
 package src;
+
 import java.util.Arrays;
 import java.util.Scanner;
-public class ActividadesRepaso5_3 {
+public class ActividadRepaso5_1 {
 	static Scanner sc= new Scanner (System.in);
 	public static void medias(double [] media, int suma, int media1) {
 		for (int j=0; j<media.length; j++) {
